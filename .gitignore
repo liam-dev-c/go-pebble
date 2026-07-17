@@ -1,0 +1,4 @@
+/build/
+/generated/
+.lock-waf_linux_build
+.idea/
